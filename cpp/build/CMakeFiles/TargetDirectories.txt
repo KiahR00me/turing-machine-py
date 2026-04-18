@@ -1,0 +1,3 @@
+C:/Users/Jerome/Documents/Portfolio/GITHUB/PYTHON/turing-machine-py/cpp/build/CMakeFiles/tm_cli.dir
+C:/Users/Jerome/Documents/Portfolio/GITHUB/PYTHON/turing-machine-py/cpp/build/CMakeFiles/edit_cache.dir
+C:/Users/Jerome/Documents/Portfolio/GITHUB/PYTHON/turing-machine-py/cpp/build/CMakeFiles/rebuild_cache.dir

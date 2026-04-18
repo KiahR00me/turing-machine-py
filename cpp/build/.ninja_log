@@ -1,0 +1,10 @@
+# ninja log v7
+41	1459	7982188566210850	CMakeFiles/tm_cli.dir/src/turing_machine.cpp.obj	71a58fdf71607cce
+136	2776	7982212441698201	CMakeFiles/tm_cli.dir/src/machines.cpp.obj	cd931bb087c25335
+126	2730	7982212441602404	CMakeFiles/tm_cli.dir/src/main.cpp.obj	c4033f79cbe18fa2
+2776	3863	7982212468099497	tm_cli.exe	58cff127e5c8f8cf
+7	43	7982188565125994	clean	b5c5b50a77fb97f2
+93	754	7982216657773897	build.ninja	3f03b34ba120618e
+93	754	7982216657548396	C:/Users/Jerome/Documents/Portfolio/GITHUB/PYTHON/turing-machine-py/cpp/build/cmake_install.cmake	3f03b34ba120618e
+146	3142	7982216660924310	CMakeFiles/tm_cli.dir/src/main.cpp.obj	c4033f79cbe18fa2
+3144	4166	7982216690878375	tm_cli.exe	58cff127e5c8f8cf
